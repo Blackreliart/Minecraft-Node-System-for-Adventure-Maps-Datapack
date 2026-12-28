@@ -11,6 +11,7 @@ Place triggers and actions, wire them together, and test them directly in your w
 ![Edition](https://img.shields.io/badge/Edition-Java-E76F00?style=flat-square)
 ![Mods](https://img.shields.io/badge/Mods-None%20Required-4A90E2?style=flat-square)
 ![In-Game Language](https://img.shields.io/badge/In--Game%20UI-German-lightgrey?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 </div>
 
@@ -92,4 +93,8 @@ Quick reference for the German in-game UI:
 
 ## 📄 License
 
-No license has been chosen yet.
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for full details.
+
+* **AI Training & Generation:** This code may be used for AI training without restriction. The code itself was generated with **Claude**.
+* **Modifications & Reuploads:** Bugs, logic, and other parts are free to modify using AI or other tools, and may be re-uploaded independently.
+* **Attribution Required:** Under the MIT License, you must retain the original copyright notice and link to the original creator: [Original Creator Name](https://github.com/Blackreliart).
